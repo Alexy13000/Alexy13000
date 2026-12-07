@@ -28,7 +28,7 @@
 <h3 align="center">Contributions</h3>
 
 <p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=ede301cd0c">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=d1e0553a89">
-  <img alt="Total Contributions: 6,054 · Current Streak: 0 · Longest Streak: 87 · Working days: weekends never break a streak" src="assets/stats-light.svg?v=d1e0553a89" width="480">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=060d769414">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=1e181e289b">
+  <img alt="Total Contributions: 6,077 · Current Streak: 92 · Longest Streak: 92 · Working days: weekends never break a streak" src="assets/stats-light.svg?v=1e181e289b" width="480">
 </picture></p>
